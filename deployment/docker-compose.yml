@@ -1,0 +1,13 @@
+services:
+  web:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+
+    container_name: cicd-pipeline-app
+
+    ports:
+      - "5000:5000"
+
+    restart: unless-stopped
+
