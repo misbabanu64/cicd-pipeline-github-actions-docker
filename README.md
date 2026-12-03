@@ -235,7 +235,7 @@ The following screenshots provide evidence of the implementation and successful 
 | ![Docker Health Check](screenshots/05-Docker-Health-Check.png) | Docker application health check |
 | ![Trivy Security Scan](screenshots/06-trivy-security-scan.png) | Trivy security scan |
 | ![Initial Trivy Scan](screenshots/07-trivy-initial-security-scan.png) | Initial image scan |
-| ![GitHub Actions Trivy](screenshots/08-github-actions-trivy-success.png) | CI workflow with Docker build and Trivy |
+| ![GitHub Actions Trivy](screenshots/08-github-actions-docker-trivy-success.png) | CI workflow with Docker build and Trivy |
 
 ### Docker Hub and Deployment
 
